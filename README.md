@@ -1,4 +1,4 @@
-# Mullet Over
+#Icefishin
 
 A libGDX desktop remake of Club Penguin's Ice Fishing, with new parts added before the fishing. You're a penguin in a beanie and a life vest. You walk across a frozen lake, use a sonar to find a good spot, break through the ice with a timing meter, and then play the classic game: raise and lower one line through the hole, catch yellow fish, dodge barrels, boots, jellyfish, sharks and crabs, and save your last fish to bait the Mullet. Everything is drawn in code (flat colours, thick black outlines) and every sound is synthesized, so there are no copied assets.
 
