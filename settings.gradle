@@ -1,0 +1,2 @@
+rootProject.name = 'MulletOver'
+include 'core', 'lwjgl3'
